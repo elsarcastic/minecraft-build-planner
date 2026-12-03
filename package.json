@@ -1,0 +1,20 @@
+{
+  "name": "minecraft-build-planner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "next build",
+    "start": "next start",
+    "build:sites": "PLANNER_STATIC_EXPORT=1 next build && node scripts/build-worker.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
